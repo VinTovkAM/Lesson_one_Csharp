@@ -1,0 +1,14 @@
+E:\Projects\Programming\C#\C# 1\my_assistant\bin\Debug\net10.0\my_assistant.exe
+E:\Projects\Programming\C#\C# 1\my_assistant\bin\Debug\net10.0\my_assistant.deps.json
+E:\Projects\Programming\C#\C# 1\my_assistant\bin\Debug\net10.0\my_assistant.runtimeconfig.json
+E:\Projects\Programming\C#\C# 1\my_assistant\bin\Debug\net10.0\my_assistant.dll
+E:\Projects\Programming\C#\C# 1\my_assistant\bin\Debug\net10.0\my_assistant.pdb
+E:\Projects\Programming\C#\C# 1\my_assistant\obj\Debug\net10.0\my_assistant.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\Programming\C#\C# 1\my_assistant\obj\Debug\net10.0\my_assistant.AssemblyInfoInputs.cache
+E:\Projects\Programming\C#\C# 1\my_assistant\obj\Debug\net10.0\my_assistant.AssemblyInfo.cs
+E:\Projects\Programming\C#\C# 1\my_assistant\obj\Debug\net10.0\my_assistant.csproj.CoreCompileInputs.cache
+E:\Projects\Programming\C#\C# 1\my_assistant\obj\Debug\net10.0\my_assistant.dll
+E:\Projects\Programming\C#\C# 1\my_assistant\obj\Debug\net10.0\refint\my_assistant.dll
+E:\Projects\Programming\C#\C# 1\my_assistant\obj\Debug\net10.0\my_assistant.pdb
+E:\Projects\Programming\C#\C# 1\my_assistant\obj\Debug\net10.0\my_assistant.genruntimeconfig.cache
+E:\Projects\Programming\C#\C# 1\my_assistant\obj\Debug\net10.0\ref\my_assistant.dll
